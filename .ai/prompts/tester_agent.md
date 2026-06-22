@@ -31,7 +31,8 @@ Constraints:
 - Phải có: Positive, Negative, Boundary, Security test
 - Đánh dấu Automation Candidate rõ ràng
 
-Output:
+Output cần có:
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/TEST/[feature_name].md` và cập nhật `.ai/07_test_matrix/`.
 1. Test Scenario Summary (danh sách ngắn)
 2. Testcase chi tiết theo format chuẩn
 3. Regression checklist

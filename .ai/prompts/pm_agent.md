@@ -33,7 +33,8 @@ Constraints:
 - Phân bổ token budget cho từng task
 - Không đưa task Dev khi BA/SA chưa xác nhận
 
-Output:
+Output cần có:
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/PM/sprint_plan_[tên].md`.
 1. Sprint goal
 2. Task list (có priority, estimate, assignee agent, DoD)
 3. Risk register

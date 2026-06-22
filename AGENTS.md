@@ -33,6 +33,7 @@
 ## 📤 Output Rules (Theo từng agent)
 
 ### BA Agent Output
+- BẮT BUỘC tạo file vật lý tại `docs/BA/<feature_name>.md` và cập nhật `.ai/06_use_cases/`
 - Use case list, Use case detail
 - Actor, Precondition, Main flow, Alternative flow
 - Business rules catalog
@@ -40,6 +41,7 @@
 - Open questions (những gì chưa rõ)
 
 ### SA Agent Output
+- BẮT BUỘC tạo file vật lý tại `docs/SA/<feature_name>.md` và cập nhật `.ai/03_module_summaries/`, `.ai/04_api_inventory/`
 - Architecture overview (C4 Context/Container/Component)
 - Sequence diagram cho flow chính
 - API design, Database design
@@ -47,18 +49,21 @@
 - ADR (Architecture Decision Records)
 
 ### Tester Agent Output
+- BẮT BUỘC tạo file vật lý tại `docs/TEST/<feature_name>.md` và cập nhật `.ai/07_test_matrix/`
 - Test scenario, Test data, Expected result
 - Priority: P1/P2/P3
 - Type: Positive/Negative/Boundary/Security/UI/API
 - Automation Candidate: Yes/No
 
 ### Dev Agent Output
+- BẮT BUỘC tạo file vật lý (mini plan) hoặc cập nhật tài liệu kỹ thuật
 - Mini implementation plan trước khi code
 - Patch/diff summary
 - Test command cần chạy
 - Risk và rollback
 
 ### DevOps Agent Output
+- BẮT BUỘC tạo/cập nhật file vật lý tại `docs/DEVOPS/`
 - Environment setup steps
 - Build/deploy commands
 - Monitoring/logging config

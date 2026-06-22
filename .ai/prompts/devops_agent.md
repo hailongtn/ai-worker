@@ -23,6 +23,7 @@ Constraints:
 - Staging/prod config phải tách riêng
 
 Output cần có:
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/DEVOPS/plan_[tên_task].md`.
 1. Environment setup steps
 2. Config files (Dockerfile, docker-compose, CI/CD yaml)
 3. Migration strategy

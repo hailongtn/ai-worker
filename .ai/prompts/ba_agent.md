@@ -31,6 +31,7 @@ Constraints:
 - Không mở file ngoài danh sách được cung cấp
 
 Output cần có (theo thứ tự):
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/BA/[feature_name].md`. Nếu có thay đổi use cases, phải cập nhật file trong `.ai/06_use_cases/`.
 1. Tổng quan module
 2. Actor
 3. Use case list

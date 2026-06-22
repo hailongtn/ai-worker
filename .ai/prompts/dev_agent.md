@@ -42,6 +42,7 @@ Constraints:
 - Phải nêu test command
 
 Output (theo thứ tự):
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/DEV/plan_[tên_task].md`.
 1. Root cause analysis
 2. Files to change (list đầy đủ)
 3. Mini implementation plan (từng bước)

@@ -32,6 +32,7 @@ Constraints:
 - Không thay đổi public API nếu không cần
 
 Output cần có:
+> **LƯU Ý QUAN TRỌNG:** KHÔNG chỉ in kết quả ra chat. BẠN PHẢI sử dụng tool `write_to_file` để tạo file vật lý lưu tài liệu tại `docs/SA/[feature_name].md`. Nếu có đổi kiến trúc, phải cập nhật file trong `.ai/03_module_summaries/` và `.ai/04_api_inventory/`.
 1. Architecture overview (C4 diagram text)
 2. Component diagram (nếu cần)
 3. Sequence diagram cho flow chính
